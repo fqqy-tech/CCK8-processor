@@ -1,0 +1,6 @@
+interface:
+  display_name: "CCK8 Data Processor"
+  short_description: "Analyze CCK8 plate viability data."
+  default_prompt: "Use $cck8-data-processor to analyze CCK8 absorbance data from a 96-well plate layout."
+policy:
+  allow_implicit_invocation: true

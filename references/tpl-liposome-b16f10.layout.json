@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "experiment": "TPL liposome CCK8",
+    "cell_line": "B16-F10",
+    "drug": "TPL liposome",
+    "date": "2026-06-16",
+    "unit": "nM"
+  },
+  "subtract": "background_wells",
+  "background_wells": ["A1:A12"],
+  "no_cck8_wells": ["B1", "B12"],
+  "control_group": "Blank control",
+  "groups": [
+    {"name": "TPL 160 nM", "concentration": 160, "wells": ["B2:G2"]},
+    {"name": "TPL 80 nM", "concentration": 80, "wells": ["B3:G3"]},
+    {"name": "TPL 40 nM", "concentration": 40, "wells": ["B4:G4"]},
+    {"name": "TPL 20 nM", "concentration": 20, "wells": ["B5:G5"]},
+    {"name": "TPL 10 nM", "concentration": 10, "wells": ["B6:G6"]},
+    {"name": "Blank liposome", "wells": ["B7:G7"]},
+    {"name": "Blank control", "wells": ["B8:G8"]},
+    {"name": "TPL 60 nM", "concentration": 60, "wells": ["B9:G9"]}
+  ]
+}

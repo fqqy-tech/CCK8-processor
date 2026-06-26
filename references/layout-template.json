@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "experiment": "",
+    "cell_line": "",
+    "drug": "",
+    "unit": "nM"
+  },
+  "subtract": "background_wells",
+  "background_wells": ["A1:A12"],
+  "no_cck8_wells": ["H1", "H12"],
+  "control_group": "Untreated control",
+  "groups": [
+    {
+      "name": "Drug 100 nM",
+      "concentration": 100,
+      "wells": ["B2:G2"]
+    },
+    {
+      "name": "Untreated control",
+      "wells": ["B8:G8"]
+    }
+  ]
+}
